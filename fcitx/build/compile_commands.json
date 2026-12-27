@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/evie/src/toaq-ime/fcitx/build",
+  "command": "/usr/bin/c++ -Dtoaq_EXPORTS -I/home/evie/src/toaq-ime/fcitx/../core/include -isystem /usr/include/Fcitx5/Core -isystem /usr/include/Fcitx5/Config -isystem /usr/include/Fcitx5/Utils -Wall -Wextra  -std=c++20 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -o CMakeFiles/toaq.dir/engine.cpp.o -c /home/evie/src/toaq-ime/fcitx/engine.cpp",
+  "file": "/home/evie/src/toaq-ime/fcitx/engine.cpp",
+  "output": "CMakeFiles/toaq.dir/engine.cpp.o"
+}
+]

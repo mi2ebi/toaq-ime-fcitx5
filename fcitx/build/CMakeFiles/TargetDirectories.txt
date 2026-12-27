@@ -1,0 +1,9 @@
+/home/evie/src/toaq-ime/fcitx/build/CMakeFiles/generate-desktop-file.dir
+/home/evie/src/toaq-ime/fcitx/build/CMakeFiles/translation-file.dir
+/home/evie/src/toaq-ime/fcitx/build/CMakeFiles/toaq.dir
+/home/evie/src/toaq-ime/fcitx/build/CMakeFiles/edit_cache.dir
+/home/evie/src/toaq-ime/fcitx/build/CMakeFiles/rebuild_cache.dir
+/home/evie/src/toaq-ime/fcitx/build/CMakeFiles/list_install_components.dir
+/home/evie/src/toaq-ime/fcitx/build/CMakeFiles/install.dir
+/home/evie/src/toaq-ime/fcitx/build/CMakeFiles/install/local.dir
+/home/evie/src/toaq-ime/fcitx/build/CMakeFiles/install/strip.dir

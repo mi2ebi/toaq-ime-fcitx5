@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC -Wall -Wextra  -shared -Wl,--no-undefined -Wl,--as-needed  -Wl,--dependency-file=CMakeFiles/toaq.dir/link.d -Wl,-soname,toaq.so -o toaq.so CMakeFiles/toaq.dir/engine.cpp.o  /usr/lib64/libFcitx5Core.so.5.1.25 /home/evie/src/toaq-ime/fcitx/../core/target/release/libtoaq_ime.a /usr/lib64/libFcitx5Config.so.5.1.25 /usr/lib64/libFcitx5Utils.so.5.1.25
