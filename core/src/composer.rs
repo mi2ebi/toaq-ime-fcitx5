@@ -160,6 +160,7 @@ mod tests {
             ("huhu' '", "húhu "),
             ("\\[ji", "[jí"),
             ("ji \\[", "jí ["),
+            ("n\\i", "ni"),
         ];
         for (keys, expected) in cases {
             assert_eq!(displayed(keys), expected, "typed {keys:?}");

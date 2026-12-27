@@ -100,8 +100,13 @@ impl Word {
     fn bare(&self) -> String {
         self.inner
             .iter()
-            .flat_map(|letter| letter.base.to_lowercase())
-            .map(|c| if c == 'i' { 'ı' } else { c })
+            .flat_map(|letter| {
+                match letter.base {
+                    'I' => 'ı',
+                    c => c,
+                }
+                .to_lowercase()
+            })
             .collect()
     }
 
