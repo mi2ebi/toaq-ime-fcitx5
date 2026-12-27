@@ -1,7 +1,0 @@
-{
-	"InstallScripts" : 
-	[
-		"/home/evie/src/toaq-ime/fcitx/build/cmake_install.cmake"
-	],
-	"Parallel" : false
-}
