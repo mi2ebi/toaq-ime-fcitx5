@@ -3,6 +3,7 @@
 
 CMakeFiles/toaq.dir/engine.cpp.o
  /home/evie/src/toaq-ime/fcitx/engine.cpp
+ /home/evie/src/toaq-ime/core/include/toaq.h
  /usr/include/Fcitx5/Config/fcitx-config/configuration.h
  /usr/include/Fcitx5/Config/fcitx-config/enum.h
  /usr/include/Fcitx5/Config/fcitx-config/fcitxconfig_export.h
@@ -15,17 +16,34 @@ CMakeFiles/toaq.dir/engine.cpp.o
  /usr/include/Fcitx5/Core/fcitx/addoninfo.h
  /usr/include/Fcitx5/Core/fcitx/addoninstance.h
  /usr/include/Fcitx5/Core/fcitx/addoninstance_details.h
+ /usr/include/Fcitx5/Core/fcitx/addonloader.h
+ /usr/include/Fcitx5/Core/fcitx/addonmanager.h
+ /usr/include/Fcitx5/Core/fcitx/candidateaction.h
+ /usr/include/Fcitx5/Core/fcitx/candidatelist.h
  /usr/include/Fcitx5/Core/fcitx/event.h
  /usr/include/Fcitx5/Core/fcitx/fcitxcore_export.h
+ /usr/include/Fcitx5/Core/fcitx/globalconfig.h
+ /usr/include/Fcitx5/Core/fcitx/inputcontext.h
+ /usr/include/Fcitx5/Core/fcitx/inputcontextmanager.h
+ /usr/include/Fcitx5/Core/fcitx/inputcontextproperty.h
  /usr/include/Fcitx5/Core/fcitx/inputmethodengine.h
  /usr/include/Fcitx5/Core/fcitx/inputmethodentry.h
+ /usr/include/Fcitx5/Core/fcitx/inputpanel.h
+ /usr/include/Fcitx5/Core/fcitx/instance.h
+ /usr/include/Fcitx5/Core/fcitx/surroundingtext.h
+ /usr/include/Fcitx5/Core/fcitx/text.h
  /usr/include/Fcitx5/Core/fcitx/userinterface.h
  /usr/include/Fcitx5/Utils/fcitx-utils/capabilityflags.h
  /usr/include/Fcitx5/Utils/fcitx-utils/color.h
+ /usr/include/Fcitx5/Utils/fcitx-utils/connectableobject.h
+ /usr/include/Fcitx5/Utils/fcitx-utils/eventdispatcher.h
  /usr/include/Fcitx5/Utils/fcitx-utils/fcitxutils_export.h
  /usr/include/Fcitx5/Utils/fcitx-utils/flags.h
  /usr/include/Fcitx5/Utils/fcitx-utils/fs.h
+ /usr/include/Fcitx5/Utils/fcitx-utils/handlertable.h
+ /usr/include/Fcitx5/Utils/fcitx-utils/handlertable_details.h
  /usr/include/Fcitx5/Utils/fcitx-utils/i18nstring.h
+ /usr/include/Fcitx5/Utils/fcitx-utils/intrusivelist.h
  /usr/include/Fcitx5/Utils/fcitx-utils/key.h
  /usr/include/Fcitx5/Utils/fcitx-utils/keysym.h
  /usr/include/Fcitx5/Utils/fcitx-utils/keysymgen.h
@@ -33,9 +51,14 @@ CMakeFiles/toaq.dir/engine.cpp.o
  /usr/include/Fcitx5/Utils/fcitx-utils/macros.h
  /usr/include/Fcitx5/Utils/fcitx-utils/metastring.h
  /usr/include/Fcitx5/Utils/fcitx-utils/misc.h
+ /usr/include/Fcitx5/Utils/fcitx-utils/rect.h
  /usr/include/Fcitx5/Utils/fcitx-utils/semver.h
+ /usr/include/Fcitx5/Utils/fcitx-utils/signals.h
+ /usr/include/Fcitx5/Utils/fcitx-utils/signals_details.h
  /usr/include/Fcitx5/Utils/fcitx-utils/stringutils.h
  /usr/include/Fcitx5/Utils/fcitx-utils/stringutils_details.h
+ /usr/include/Fcitx5/Utils/fcitx-utils/textformatflags.h
+ /usr/include/Fcitx5/Utils/fcitx-utils/trackableobject.h
  /usr/include/Fcitx5/Utils/fcitx-utils/tuplehelpers.h
  /usr/include/alloca.h
  /usr/include/asm-generic/bitsperlong.h
@@ -354,6 +377,7 @@ CMakeFiles/toaq.dir/engine.cpp.o
  /usr/include/wchar.h
  /usr/include/wctype.h
  /usr/lib/gcc/x86_64-redhat-linux/16/include/stdarg.h
+ /usr/lib/gcc/x86_64-redhat-linux/16/include/stdbool.h
  /usr/lib/gcc/x86_64-redhat-linux/16/include/stddef.h
  /usr/lib/gcc/x86_64-redhat-linux/16/include/stdint.h
 
